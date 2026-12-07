@@ -15,3 +15,4 @@ Se carga en Netlify → Site configuration → Environment variables. No se escr
 
 Hay que actualizarlos en dos lugares: en `public/index.html` (lo que ve el cliente) y en
 `netlify/functions/pago.mjs` (lo que cobra Mercado Pago).
+Token configurado
